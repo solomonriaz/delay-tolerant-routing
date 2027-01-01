@@ -1,6 +1,6 @@
-# carrypigeon
+# delay-tolerant-routing
 
-[![tests](https://github.com/solomonriaz/carrypigeon/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/carrypigeon/actions/workflows/tests.yml)
+[![tests](https://github.com/solomonriaz/delay-tolerant-routing/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/delay-tolerant-routing/actions/workflows/tests.yml)
 
 Two radios in a valley can talk only while they are close to each other. A message then has to be carried by someone and handed over later. This project compares five ways to decide who carries what. In a busy network, a plan made from the known meeting times delivered 93% of the messages in time. Copying everything to everyone delivered 61% and used three times as many handovers.
 
@@ -68,8 +68,8 @@ So the answer depends on two questions. With little traffic and unsure meetings,
 ## Run it
 
 ```
-git clone https://github.com/solomonriaz/carrypigeon
-cd carrypigeon
+git clone https://github.com/solomonriaz/delay-tolerant-routing
+cd delay-tolerant-routing
 pip install -e ".[dev]"
 pytest
 python benchmark.py
